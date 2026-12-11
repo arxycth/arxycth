@@ -90,9 +90,9 @@ I am a Full-stack Developer with a strong focus on enterprise-scale web applicat
 ## GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=arxycth&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=true&order=2" height="150" alt="languages graph" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=arxycth&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=true&order=2" height="150" alt="languages graph" />
   
-  <br><br>
+  <br>
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arxycth/arxycth/output/github-contribution-grid-snake-dark.svg">
